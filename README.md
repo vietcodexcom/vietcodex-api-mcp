@@ -2,6 +2,8 @@
 
 # VietCodex MCP (`io.github.vietcodexcom/vietcodex-api-mcp`)
 
+[![VietCodex MCP connector](https://glama.ai/mcp/connectors/com.vietcodex.api/viet-codex-unified-credit-api-and-mcp-gateway/badges/score.svg)](https://glama.ai/mcp/connectors/com.vietcodex.api/viet-codex-unified-credit-api-and-mcp-gateway)
+
 Pay-as-you-go AI media and document processing over **Streamable HTTP MCP** — zero local GPU, zero Docker build, and a free `estimate_job_cost` pricing probe before spending credits (`1 credit = $0.001 USD`).
 
 ## 1-Click Install
