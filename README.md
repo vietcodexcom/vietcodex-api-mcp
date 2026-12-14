@@ -17,7 +17,7 @@ Pay-as-you-go AI media and document processing over **Streamable HTTP MCP** — 
 
 - **MCP Endpoint (Streamable HTTP):** `https://api.vietcodex.com/mcp`
 - **Free Probe:** `tools/list`, `resources/list`, `prompts/list`, and `estimate_job_cost` work without authentication.
-- **Paid Tools Auth:** Pass `Authorization: Bearer vc_live_<your_key>` (set `VIETCODEX_API_KEY` in your client env). Get keys & credits at [https://api.vietcodex.com/docs#pricing](https://api.vietcodex.com/docs#pricing).
+- **Developer Console (200 Free Credits):** Create an account and get an instant `vc_live_...` API key at [https://api.vietcodex.com/console](https://api.vietcodex.com/console) (`Authorization: Bearer vc_live_<your_key>` / `VIETCODEX_API_KEY`).
 - **Machine-Readable Docs:** [https://api.vietcodex.com/llms.txt](https://api.vietcodex.com/llms.txt)
 
 ## MCP Tools & Pricing (`1 credit = $0.001 USD`)
