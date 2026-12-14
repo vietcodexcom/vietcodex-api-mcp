@@ -1,0 +1,33 @@
+{
+  "$schema": "https://cursor.com/schemas/plugin.schema.json",
+  "name": "vietcodex",
+  "displayName": "VietCodex Media & OCR",
+  "version": "0.1.0",
+  "description": "Pay-as-you-go Streamable HTTP MCP tools for burned-in video hardsub OCR, multilingual speech transcription, Demucs stem separation, PDF table extraction, and artistic QR codes.",
+  "author": {
+    "name": "VietCodex",
+    "url": "https://api.vietcodex.com"
+  },
+  "homepage": "https://api.vietcodex.com",
+  "repository": "https://github.com/vietcodexcom/vietcodex-api-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "ocr",
+    "hardsub",
+    "subtitles",
+    "transcription",
+    "demucs",
+    "pdf-tables",
+    "qr-art"
+  ],
+  "skills": "skills/",
+  "mcpServers": {
+    "vietcodex": {
+      "url": "https://api.vietcodex.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${env:VIETCODEX_API_KEY}"
+      }
+    }
+  }
+}

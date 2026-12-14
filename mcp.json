@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "vietcodex": {
+      "url": "https://api.vietcodex.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${env:VIETCODEX_API_KEY}"
+      }
+    }
+  }
+}

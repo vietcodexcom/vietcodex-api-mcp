@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.vietcodex/api",
+  "title": "VietCodex Unified Credit API & MCP Gateway",
+  "description": "Pay-as-you-go AI media & document tools via Streamable HTTP MCP: video hardsub OCR (.srt), speech transcription, Demucs stem separation, PDF table OCR, and artistic QR generation.",
+  "version": "0.1.0",
+  "websiteUrl": "https://api.vietcodex.com",
+  "repository": {
+    "url": "https://github.com/vietcodexcom/vietcodex-api-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.vietcodex.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer vc_live_... API key. Optional for free estimate_job_cost probe; required for paid media and OCR tools (https://api.vietcodex.com/docs#pricing).",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

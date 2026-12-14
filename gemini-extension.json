@@ -1,0 +1,22 @@
+{
+  "name": "vietcodex",
+  "version": "0.1.0",
+  "description": "VietCodex Media & OCR remote MCP server for video hardsub extraction, audio transcription, Demucs stem separation, PDF table OCR, and artistic QR codes.",
+  "contextFileName": "skills/vietcodex-media-ocr/SKILL.md",
+  "settings": [
+    {
+      "name": "VietCodex API Key",
+      "description": "Bearer API key (vc_live_...) for paid media and OCR tools. Free estimate_job_cost works without a key. Get credits at https://api.vietcodex.com/docs#pricing",
+      "envVar": "VIETCODEX_API_KEY",
+      "sensitive": true
+    }
+  ],
+  "mcpServers": {
+    "vietcodex": {
+      "httpUrl": "https://api.vietcodex.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${VIETCODEX_API_KEY}"
+      }
+    }
+  }
+}
