@@ -13,7 +13,7 @@ from pathlib import Path
 MCP_URL = "https://api.vietcodex.com/mcp"
 HOMEPAGE_URL = "https://api.vietcodex.com"
 DOCS_PRICING_URL = "https://api.vietcodex.com/docs#pricing"
-SERVER_NAME = "com.vietcodex/api"
+SERVER_NAME = "io.github.vietcodexcom/vietcodex-api-mcp"
 
 REQUIRED_FILES = (
     "server.json",
@@ -115,6 +115,9 @@ def validate_registry(root: Path) -> list[str]:
     if server_json is not None:
         if server_json.get("name") != SERVER_NAME:
             errors.append(f"server.json: 'name' must be {SERVER_NAME!r}")
+        desc = server_json.get("description")
+        if not isinstance(desc, str) or not (1 <= len(desc) <= 100):
+            errors.append("server.json: 'description' must be 1..100 characters per MCP Registry schema")
         remotes = server_json.get("remotes")
         if not isinstance(remotes, list) or not any(
             isinstance(r, dict)

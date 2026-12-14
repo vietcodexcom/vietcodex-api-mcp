@@ -1,6 +1,6 @@
 [VietCodex Unified API & MCP](https://api.vietcodex.com) — Remote Streamable HTTP MCP server (`https://api.vietcodex.com/mcp`) for video hardsub OCR, multilingual speech transcription, Demucs audio stem separation, PDF table extraction, and artistic QR generation.
 
-# VietCodex MCP (`com.vietcodex/api`)
+# VietCodex MCP (`io.github.vietcodexcom/vietcodex-api-mcp`)
 
 Pay-as-you-go AI media and document processing over **Streamable HTTP MCP** — zero local GPU, zero Docker build, and a free `estimate_job_cost` pricing probe before spending credits (`1 credit = $0.001 USD`).
 
@@ -8,7 +8,7 @@ Pay-as-you-go AI media and document processing over **Streamable HTTP MCP** — 
 
 - **Install in Cursor:** [Add VietCodex MCP to Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=vietcodex&config=eyJ1cmwiOiJodHRwczovL2FwaS52aWV0Y29kZXguY29tL21jcCJ9)
 - **Install in VS Code:** [Add VietCodex MCP to VS Code](vscode:mcp/install?%7B%22name%22%3A%22vietcodex%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fapi.vietcodex.com%2Fmcp%22%7D)
-- **VS Code Official Registry:** [Install `com.vietcodex/api`](vscode:mcp/by-name/com.vietcodex/api)
+- **VS Code Official Registry:** [Install `io.github.vietcodexcom/vietcodex-api-mcp`](vscode:mcp/by-name/io.github.vietcodexcom/vietcodex-api-mcp)
 - **AI Agents (Cline / Claude / Gemini):** See [`llms-install.md`](./llms-install.md) and [`skills/vietcodex-media-ocr/SKILL.md`](./skills/vietcodex-media-ocr/SKILL.md).
 
 ## Endpoint & Authentication
@@ -59,18 +59,14 @@ claude mcp add --transport http vietcodex https://api.vietcodex.com/mcp \
 gemini extensions install https://github.com/vietcodexcom/vietcodex-api-mcp
 ```
 
-## Official MCP Registry Publishing (`com.vietcodex/api`)
+## Official MCP Registry Publishing (`io.github.vietcodexcom/vietcodex-api-mcp`)
 
-### DNS TXT Verification Checklist
-1. Generate an Ed25519 key pair for domain verification on `vietcodex.com`.
-2. Add a `TXT` record on the apex domain `vietcodex.com` (`@`):
-   `v=MCPv1; k=ed25519; p=<ed25519_public_key>`
-3. Verify DNS propagation (`dig TXT vietcodex.com +short`).
-4. Authenticate and publish from `mcp-registry/`:
-   ```bash
-   mcp-publisher login dns --domain vietcodex.com --private-key "$MCP_DNS_PRIVATE_KEY"
-   mcp-publisher publish
-   ```
+Published automatically via GitHub Actions OIDC (`.github/workflows/publish-mcp-registry.yml`) using Sigstore-verified `mcp-publisher`:
+
+```bash
+mcp-publisher login github-oidc
+mcp-publisher publish
+```
 
 ## License
 

@@ -1,8 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "com.vietcodex/api",
+  "name": "io.github.vietcodexcom/vietcodex-api-mcp",
   "title": "VietCodex Unified Credit API & MCP Gateway",
-  "description": "Pay-as-you-go AI media & document tools via Streamable HTTP MCP: video hardsub OCR (.srt), speech transcription, Demucs stem separation, PDF table OCR, and artistic QR generation.",
+  "description": "Pay-as-you-go AI media & OCR: video hardsub SRT, speech-to-text, audio stems, PDF tables, QR art.",
   "version": "0.1.0",
   "websiteUrl": "https://api.vietcodex.com",
   "repository": {
