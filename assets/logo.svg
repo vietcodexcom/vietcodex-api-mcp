@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="256" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="100%" stop-color="#111C33"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="40" y1="48" x2="216" y2="208" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="55%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="52" fill="url(#bg)"/>
+  <rect x="6" y="6" width="244" height="244" rx="46" stroke="#1E293B" stroke-width="4"/>
+  <!-- Corner OCR / scan frame accents -->
+  <path d="M52 74V56C52 53.7909 53.7909 52 56 52H74" stroke="#34D399" stroke-width="6" stroke-linecap="round"/>
+  <path d="M182 52H200C202.209 52 204 53.7909 204 56V74" stroke="#22D3EE" stroke-width="6" stroke-linecap="round"/>
+  <path d="M52 182V200C52 202.209 53.7909 204 56 204H74" stroke="#22D3EE" stroke-width="6" stroke-linecap="round"/>
+  <path d="M182 204H200C202.209 204 204 202.209 204 200V182" stroke="#38BDF8" stroke-width="6" stroke-linecap="round"/>
+  <!-- Monogram V + C -->
+  <path d="M74 92L104 166L134 92" stroke="url(#accent)" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M188 106C180 96 168 92 156 94C138 97 128 111 128 128C128 145 138 159 156 162C168 164 180 160 188 150" stroke="#F8FAFC" stroke-width="16" stroke-linecap="round"/>
+  <!-- Audio / OCR pulse bar -->
+  <rect x="92" y="184" width="72" height="8" rx="4" fill="url(#accent)" opacity="0.9"/>
+</svg>

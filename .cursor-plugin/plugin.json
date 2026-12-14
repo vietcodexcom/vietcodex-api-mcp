@@ -10,6 +10,7 @@
   },
   "homepage": "https://api.vietcodex.com",
   "repository": "https://github.com/vietcodexcom/vietcodex-api-mcp",
+  "logo": "assets/logo.svg",
   "license": "MIT",
   "keywords": [
     "mcp",
